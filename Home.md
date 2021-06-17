@@ -5,6 +5,12 @@
 **Жир**
 _Косой_
 
+```ruby
+  def foo
+    puts 'bar'
+  end
+```
+
 `const App = () =>{
     return (
         <div className="app">
