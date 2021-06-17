@@ -5,7 +5,7 @@
 **Жир**
 _Косой_
 
-```html
+```javascript
 const App = () =>{
     return (
         <div className="app">
