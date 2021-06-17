@@ -5,13 +5,8 @@
 **Жир**
 _Косой_
 
-```ruby
-  def foo
-    puts 'bar'
-  end
 ```
-
-`const App = () =>{
+const App = () =>{
     return (
         <div className="app">
         <AppHeader/>
@@ -23,7 +18,8 @@ _Косой_
         <PostAddForm/>
         </div>
     )
-}`
+}
+```
 
 [Ссылка](#)
 
